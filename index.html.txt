@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stream of Living Waters Register</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f8fc;
+    color:#222;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* NAVIGATION */
+nav{
+    background:#0d47a1;
+    padding:15px 0;
+}
+nav .nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav h1{
+    color:white;
+    font-size:18px;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+nav ul li a:hover{
+    opacity:0.8;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(to right,#1976d2,#42a5f5);
+    color:white;
+}
+.hero img{
+    width:220px;
+    max-width:80%;
+    margin-bottom:20px;
+}
+.hero h2{
+    font-size:32px;
+    margin-bottom:10px;
+}
+.hero p{
+    font-size:16px;
+}
+
+/* SECTION */
+.section{
+    padding:50px 0;
+    text-align:center;
+}
+.section h2{
+    margin-bottom:20px;
+    color:#0d47a1;
+}
+
+/* FORM */
+.form-box{
+    max-width:500px;
+    margin:auto;
+    text-align:left;
+}
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+button{
+    width:100%;
+    padding:12px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+button:hover{
+    background:#1565c0;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    margin-top:30px;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+th{
+    background:#1976d2;
+    color:white;
+    padding:12px;
+}
+td{
+    padding:12px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+}
+
+/* FOOTER */
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px 0;
+    margin-top:40px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+    nav .nav-container{
+        flex-direction:column;
+        gap:10px;
+    }
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+        align-items:center;
+    }
+    .hero h2{
+        font-size:24px;
+    }
+    .hero img{
+        width:160px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-container">
+<h1>SLW Register</h1>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Register</a></li>
+<li><a href="#">Records</a></li>
+</ul>
+</div>
+</nav>
+
+<section class="hero">
+<img src="logo.jpg" alt="Church Logo">
+<h2>Worship Team Timesheet</h2>
+<p>Sunday Attendance Register (05:00 – 23:59)</p>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Submit Attendance</h2>
+<div class="form-box">
+<input type="text" placeholder="Enter Your Name">
+<input type="time">
+<input type="time">
+<button>Submit</button>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Current Week Records</h2>
+<table>
+<tr>
+<th>Name</th>
+<th>Time In</th>
+<th>Time Out</th>
+</tr>
+<tr>
+<td>Example Name</td>
+<td>05:10</td>
+<td>09:30</td>
+</tr>
+</table>
+</div>
+</section>
+
+<footer>
+© 2026 Streams of Living Waters Family Church
+</footer>
+
+</body>
+</html>
